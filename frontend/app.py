@@ -15,7 +15,7 @@ BACKEND_URL = "http://localhost:7860"
 # ---------------------------------------------------------
 
 st.set_page_config(
-    page_title="Aurora Stays ",
+    page_title="Aurora Stays",
     page_icon="🏨",
     layout="wide"
 )
